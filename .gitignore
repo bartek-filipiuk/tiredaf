@@ -1,0 +1,13 @@
+# Documentation (local only)
+*.md
+!README.md
+
+# Environment files
+.env*
+
+# Claude Code
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
